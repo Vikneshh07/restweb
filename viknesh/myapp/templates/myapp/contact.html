@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Breeze | Contact</title>
+    <link rel="stylesheet" href="{% static 'myapp/style.css' %}">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="{% url 'royalbreeze' %}">ROYAL <span>BREEZE</span></a>
+        <nav>
+            <a href="{% url 'royalbreeze' %}">Home</a>
+            <a href="{% url 'menu' %}">Menu</a>
+            <a class="active" href="{% url 'contact' %}">Contact</a>
+            <a href="{% url 'team' %}">Our team</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+            <h1>Contact Us</h1>
+            <p>Have a question? Get in touch with our team.</p>
+        </section>
+
+        <section class="section contact-layout">
+            <div class="contact-details">
+                <h2>Visit Royal Breeze</h2>
+                <p><strong>Address</strong><br>Chennai, Tamil Nadu, India</p>
+                <p><strong>Phone</strong><br>+91 98765 43210</p>
+                <p><strong>Email</strong><br>hello@royalbreeze.example</p>
+                <p class="small-note">Replace these sample details with your restaurant's actual contact information.</p>
+            </div>
+
+            <form class="contact-form" method="post">
+                {% csrf_token %}
+                <h2>Send a message</h2>
+                {% if messages %}
+                    {% for message in messages %}
+                        <p class="form-success" role="status">{{ message }}</p>
+                    {% endfor %}
+                {% endif %}
+
+                <label for="{{ form.name.id_for_label }}">Your name</label>
+                {{ form.name }}
+                {% for error in form.name.errors %}<p class="form-error">{{ error }}</p>{% endfor %}
+
+                <label for="{{ form.email.id_for_label }}">Email address</label>
+                {{ form.email }}
+                {% for error in form.email.errors %}<p class="form-error">{{ error }}</p>{% endfor %}
+
+                <label for="{{ form.message.id_for_label }}">Message</label>
+                {{ form.message }}
+                {% for error in form.message.errors %}<p class="form-error">{{ error }}</p>{% endfor %}
+
+                <button class="btn" type="submit">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Royal Breeze Restaurant. Student project website.</p>
+    </footer>
+</body>
+</html>

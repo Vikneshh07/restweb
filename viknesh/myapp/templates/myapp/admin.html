@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Breeze | Our Team</title>
+    <link rel="stylesheet" href="{% static 'myapp/style.css' %}">
+   
+</head>
+<body>
+    
+    <header class="site-header">
+        <a class="logo" href="{% url 'royalbreeze' %}">ROYAL <span>BREEZE</span></a>
+        <nav>
+            <a href="{% url 'royalbreeze' %}">Home</a>
+            <a href="{% url 'menu' %}">Menu</a>
+            <a href="{% url 'contact' %}">Contact</a>
+            <a class="active" href="{% url 'team' %}">Our team</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <p class="eyebrow">MEET THE PEOPLE</p>
+            <h1>Our Team & Guests</h1>
+            <p>The people connected with Royal Breeze.</p>
+        </section>
+
+        <section class="section">
+            <h2 class="center">Management team</h2>
+            <div class="people-grid">
+                <article class="person-card">
+                    <img src="{% static 'myapp/ceo.jpeg' %}" alt="CEO portrait">
+
+                    <div>
+                        <h3>Your CEO Name</h3>
+                        <p>Chief Executive Officer</p>
+                    </div>
+                </article>
+                <article class="person-card">
+                    <img src="{% static 'myapp/manager.jpg' %}" alt="Manager portrait">
+                    <div>
+                        <h3>Your Manager Name</h3>
+                        <p>Restaurant Manager</p>
+                    </div>
+                </article>
+                <article class="person-card">
+                    <img src="{% static 'myapp/chef.jpg' %}" alt="Head chef portrait">
+                    <div>
+                        <h3>Your Chef Name</h3>
+                        <p>Head Chef</p>
+                    </div>
+                </article>
+            </div>
+
+            <h2 class="center guest-heading">Celebrity guests</h2>
+            <div class="people-grid guest-grid">
+                <article class="person-card">
+                    <img src="{% static 'myapp/vijay.jpg' %}" alt="Actor Vijay">
+                    <div>
+                        <h3>Vijay</h3>
+                        <p>Special Celebrity Guest</p>
+                    </div>
+                </article>
+                <article class="person-card">
+                    <img src="{% static 'myapp/jon-snow.jpg' %}" alt="Kit Harington as Jon Snow">
+                    <div>
+                        <h3>Jon Snow</h3>
+                        <p>Special Guest Character</p>
+                    </div>
+                </article>
+            </div>
+
+            <p class="small-note">This is a sample admin information page for the project, not a secure admin login system.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Royal Breeze Restaurant. Student project website.</p>
+    </footer>
+</body>
+</html>

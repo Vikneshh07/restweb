@@ -1,0 +1,352 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #30271f;
+    background-color: #fffdf8;
+    line-height: 1.6;
+    padding-bottom: 60px;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #fffdf8;
+    padding: 20px 7%;
+    border-bottom: 1px solid #e9e0d3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #33251b;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a77a3c;
+}
+
+nav a {
+    color: #514438;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #a77a3c;
+}
+
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("restaurant.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 9%;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.eyebrow {
+    color: #a77a3c;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero .eyebrow {
+    color: #e6c28d;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #e6c28d;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #a77a3c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #805b2b;
+}
+
+/* Common sections */
+.section {
+    padding: 50px 8%;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.center {
+    text-align: center;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.about div,
+.about img {
+    width: 50%;
+}
+
+.about p {
+    margin-bottom: 12px;
+}
+
+.about-image {
+    height: 280px;
+    object-fit: cover;
+}
+
+.soft-bg,
+.page-banner {
+    background-color: #f5f0e7;
+}
+
+.page-banner {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.page-banner h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+}
+
+/* Food cards */
+.food-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.food-card {
+    background-color: white;
+    border: 1px solid #e9e0d3;
+    width: 33.33%;
+}
+
+.food-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 15px;
+}
+
+.card-info h3 {
+    font-size: 17px;
+}
+
+.card-info p {
+    color: #776b60;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.card-info strong {
+    color: #9a6d32;
+}
+
+.text-link {
+    color: #8d642f;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.menu-heading {
+    margin-top: 35px;
+    border-bottom: 1px solid #e4d9ca;
+    padding-bottom: 8px;
+}
+
+
+.contact-layout {
+    display: flex;
+    gap: 40px;
+}
+
+.contact-details,
+.contact-form {
+    width: 50%;
+}
+
+.contact-details p {
+    margin: 18px 0;
+}
+
+.contact-form {
+    background-color: #f5f0e7;
+    padding: 25px;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #d8cbbb;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form .btn {
+    margin-top: 15px;
+}
+
+.form-success {
+    color: #25643a;
+    margin-bottom: 12px;
+}
+
+.form-error {
+    color: #a12622;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+
+.people-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.person-card {
+    background-color: white;
+    border: 1px solid #e9e0d3;
+    width: 33.33%;
+}
+
+.person-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.person-card div {
+    padding: 15px;
+}
+
+.person-card h3 {
+    font-size: 17px;
+}
+
+.person-card p {
+    color: #776b60;
+    font-size: 14px;
+}
+
+.guest-heading {
+    margin-top: 45px;
+}
+
+.guest-grid {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.small-note {
+    color: #81776d;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #30271f;
+    color: #d8cbbb;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+
+@media screen and (max-width: 700px) {
+    .site-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .about,
+    .contact-layout,
+    .food-grid,
+    .people-grid {
+        flex-direction: column;
+    }
+
+    .about div,
+    .about img,
+    .contact-details,
+    .contact-form,
+    .food-card,
+    .person-card,
+    .guest-grid {
+        width: 100%;
+    }
+
+    .hero {
+        padding: 70px 8%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
