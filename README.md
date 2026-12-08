@@ -75,9 +75,9 @@ index.html
                 <article class="food-card">
                     <img src="{% static 'myapp/biryani.jpg' %}" alt="Chicken biryani">
                     <div class="card-info">
-                        <h3>Chicken Biryani</h3>
-                        <p>Flavourful rice with spices</p>
-                        <strong>₹220</strong>
+                     <h3>Chicken Biryani</h3>
+                     <p>Flavourful rice with spices</p>
+                      <strong>₹220</strong>
                     </div>
                 </article>
 
@@ -93,14 +93,14 @@ index.html
                 <article class="food-card">
                     <img src="{% static 'myapp/dessert .jpg' %}" alt="Dessert">
                     <div class="card-info">
-                        <h3>Sweet Dessert</h3>
-                        <p>A little treat after your meal</p>
-                        <strong>₹120</strong>
+                    <h3>Sweet Dessert</h3>
+                    <p>A little treat after your meal</p>
+                    <strong>₹120</strong>
                     </div>
                 </article>
             </div>
 
-            <p class="center"><a class="text-link" href="{% url 'menu' %}">See the full menu →</a></p>
+        <p class="center"><a class="text-link" href="{% url 'menu' %}">See the full menu →</a></p>
         </section>
     </main>
 
@@ -143,30 +143,11 @@ contact.html
                 <p class="small-note">Replace these sample details with your restaurant's actual contact information.</p>
             </div>
 
-            <form class="contact-form" method="post">
-                {% csrf_token %}
-                <h2>Send a message</h2>
-                {% if messages %}
-                    {% for message in messages %}
-                        <p class="form-success" role="status">{{ message }}</p>
-                    {% endfor %}
-                {% endif %}
-
-                <label for="{{ form.name.id_for_label }}">Your name</label>
-                {{ form.name }}
-                {% for error in form.name.errors %}<p class="form-error">{{ error }}</p>{% endfor %}
-
-                <label for="{{ form.email.id_for_label }}">Email address</label>
-                {{ form.email }}
-                {% for error in form.email.errors %}<p class="form-error">{{ error }}</p>{% endfor %}
-
-                <label for="{{ form.message.id_for_label }}">Message</label>
-                {{ form.message }}
-                {% for error in form.message.errors %}<p class="form-error">{{ error }}</p>{% endfor %}
+ 
 
                 <button class="btn" type="submit">Send message</button>
-            </form>
-        </section>
+               </form>
+              </section>
     </main>
 
     <footer>
@@ -208,10 +189,10 @@ admin.html
                 <article class="person-card">
                     <img src="{% static 'myapp/ceo.jpeg' %}" alt="CEO portrait">
 
-                    <div>
+                        <div>
                         <h3>Your CEO Name</h3>
                         <p>Chief Executive Officer</p>
-                    </div>
+                       </div>
                 </article>
                 <article class="person-card">
                     <img src="{% static 'myapp/manager.jpg' %}" alt="Manager portrait">
@@ -226,8 +207,8 @@ admin.html
                         <h3>Your Chef Name</h3>
                         <p>Head Chef</p>
                     </div>
-                </article>
-            </div>
+                    </article>
+                    </div>
 
             <h2 class="center guest-heading">Celebrity guests</h2>
             <div class="people-grid guest-grid">
@@ -244,12 +225,11 @@ admin.html
                         <h3>Jon Snow</h3>
                         <p>Special Guest Character</p>
                     </div>
-                </article>
-            </div>
+                    </article>
+                    </div>
 
-            <p class="small-note">This is a sample admin information page for the project, not a secure admin login system.</p>
-        </section>
-    </main>
+           
+       
 
     <footer>
         <p>© 2026 Royal Breeze Restaurant. Student project website.</p>
@@ -284,8 +264,7 @@ menu.html
 
         <section class="section">
             <h2 class="menu-heading">Main course</h2>
-            <div class="food-grid">
-                <article class="food-card">
+                    <article class="food-card">
                     <img src="{% static 'myapp/biryani.jpg' %}" alt="Chicken biryani">
                     <div class="card-info">
                         <h3>Chicken Biryani</h3>
@@ -301,15 +280,15 @@ menu.html
                         <strong>₹100</strong>
                     </div>
                 </article>
-                <article class="food-card">
+                     <article class="food-card">
                     <img src="{% static 'myapp/paneer.jpg' %}" alt="Paneer curry">
                     <div class="card-info">
                         <h3>Paneer Butter Masala</h3>
                         <p>Paneer in a creamy tomato gravy</p>
                         <strong>₹180</strong>
                     </div>
-                </article>
-            </div>
+                    </article>
+                    </div>
 
             <h2 class="menu-heading">Desserts & drinks</h2>
             <div class="food-grid">
@@ -339,10 +318,7 @@ menu.html
                 </article>
             </div>
 
-            <p class="small-note">Note: These menu items and prices are sample details for the college project.</p>
-        </section>
-    </main>
-
+            
     <footer>
         <p>© 2026 Royal Breeze Restaurant. Student project website.</p>
     </footer>
