@@ -1,5 +1,5 @@
 # Ex.05 Complex Problem: Restaurant Website
-## Date:03.12.2026
+## Date:04.12.2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -61,7 +61,7 @@ index.html
             <div>
                 <p class="eyebrow">A LITTLE ABOUT US</p>
                 <h2>Food made with care</h2>
-                <p>At Royal Breeze, we believe that a good meal brings people together. We serve a mix of favourite Indian dishes and tasty treats in a comfortable place.</p>
+                <p>At Royal Breeze, we believe that a good meal brings people together. We serve a mix of favourite Indian dishes and tasty treats in a 
                 <p>Visit us with your family and friends and enjoy a relaxed dining experience.</p>
             </div>
             <img class="about-image" src="{% static 'myapp/restaurant.jpg' %}" alt="Restaurant dining area">
@@ -99,10 +99,6 @@ index.html
                     </div>
                 </article>
             </div>
-
-        <p class="center"><a class="text-link" href="{% url 'menu' %}">See the full menu →</a></p>
-        </section>
-    </main>
 
     <footer>
         <p>© 2026 Royal Breeze Restaurant. Student project website.</p>
